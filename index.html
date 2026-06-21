@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+<button id="themeBtn" onclick="toggleTheme()">🌙 Dark Mode</button>
+        <h1>📋 Smart Task Manager</h1>
+<p class="subtitle">Manage your daily goals smartly 🚀</p><div class="progress-box"><div class="datetime">
+    <h3 id="clock">00:00:00</h3>
+    <p id="date">Loading Date...</p>
+</div>
+    <div class="progress-bar">
+        <div id="progressFill"></div>
+    </div>
+    <p id="progressText">0% Completed</p>
+</div>
+
+<input type="text" id="searchInput" placeholder="🔍 Search Tasks...">
+
+
+       
+
+        <div class="filters">
+            <button onclick="filterTasks('all')">All</button>
+            <button onclick="filterTasks('active')">Active</button>
+            <button onclick="filterTasks('completed')">Completed</button>
+        </div>
+        <button onclick="clearAllTasks()" class="clear-btn">
+    Clear All
+</button><div class="input-section">
+
+    <select id="priority">
+        <option value="High">🔴 High</option>
+        <option value="Medium">🟡 Medium</option>
+        <option value="Low">🟢 Low</option>
+    </select>
+
+    <input type="text" id="taskInput" placeholder="Enter a task...">
+
+    <button onclick="addTask()">Add Task</button>
+
+</div>
+        <h3>Your Tasks</h3>
+<ul id="taskList"></ul>
+
+     <div class="stats">
+
+    <div class="card">
+        <h3>Total</h3>
+        <span id="totalTasks">0</span>
+    </div>
+
+    <div class="card">
+        <h3>Completed</h3>
+        <span id="completedTasks">0</span>
+    </div>
+
+    <div class="card">
+        <h3>Pending</h3>
+        <span id="pendingTasks">0</span>
+    </div>
+
+</div>
+        <div class="footer">
+   Developed by Varun Prasad | Thiranex Internship Task 3
+</div>
+
+        
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
